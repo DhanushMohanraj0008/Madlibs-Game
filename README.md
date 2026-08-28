@@ -1,4 +1,5 @@
 🧩 Madlibs Game
+
 🎮 Overview
 Madlibs Game is a fun and interactive word game built with Python. The idea is simple — you create a hilarious or unexpected story by filling in the blanks with random words. Each playthrough gives you a unique story based on your imagination!
 
@@ -22,17 +23,14 @@ Each time you play, the story changes depending on your word choices — making 
 
 🚀 Getting Started
 Clone the repository:
-
-bash
 git clone https://github.com/DhanushMohanraj0008/Madlibs-Game.git
+
 Navigate to the project folder:
-
-bash
 cd Madlibs-Game
-Run the game:
 
-bash
+Run the game:
 python "Madlibs game.py"
+
 🧩 Example Output
 Code
 Enter an adjective (description): funny
@@ -45,12 +43,7 @@ Today I went to a funny zoo.
 In an exhibit, I saw a monkey.
 Monkey was loud and dancing.
 I was amazed.
-💡 Future Ideas
-Add multiple story templates
 
-Include random word generation
-
-Create a GUI version using Tkinter or PyQt
 
 👤 Author
 Dhanush Mohanraj  
